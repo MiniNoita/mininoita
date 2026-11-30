@@ -10,7 +10,7 @@ Game development is my dream and passion.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,nodejs,npm,html,css,angular,docker,express,gamemakerstudio,github,git,godot,mongodb,mysql,postman,svelte,vscode,bash,powershell&perline=5" />
+    <img src="https://skillicons.dev/icons?i=js,ts,py,nodejs,npm,html,css,angular,docker,express,gamemakerstudio,github,git,godot,mongodb,mysql,postman,svelte,vscode,bash,powershell&perline=5" />
   </a>
 </p>
 
